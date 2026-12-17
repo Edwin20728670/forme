@@ -7,7 +7,7 @@ permalink: /privacy/
 
 Last updated: 16 December 2026
 
-This policy explains what forme collects, why, where it is kept, who else is involved and how you delete it. forme is made by Edwin Liju ("we", "us"). If anything here is unclear, contact us at edwin@konohamedia.com.au.
+This policy explains what forme collects, why, where it is kept, who else is involved and how you delete it. forme is made by Edwin Liju ("we", "us"). If anything here is unclear, contact us at info@konohamedia.com.au.
 
 The short version: forme keeps your food, training and weight on your iPhone and syncs a copy to your private account so nothing is lost. We do not sell your data, we do not show ads, and we do not track you across other apps or websites. There are no analytics, advertising or tracking tools in forme.
 
@@ -96,11 +96,11 @@ If you signed in with Apple, deleting your account also revokes forme's access t
 
 Data forme wrote to Apple Health is kept in Apple Health, which you control. You can delete it in the Health app.
 
-If you cannot access the app, email edwin@konohamedia.com.au from the address on your account and we will delete it for you.
+If you cannot access the app, email info@konohamedia.com.au from the address on your account and we will delete it for you.
 
 ## 8. Your rights
 
-You can access, correct and export your data in the app, and delete it as described above. You can also ask us for a copy of your data or to correct it by emailing edwin@konohamedia.com.au. If you are in Australia, you can complain to us first, and if you are not satisfied, to the Office of the Australian Information Commissioner (oaic.gov.au). If you are in the EU, UK or another region with similar laws, you have equivalent rights, including to object and to complain to your local regulator.
+You can access, correct and export your data in the app, and delete it as described above. You can also ask us for a copy of your data or to correct it by emailing info@konohamedia.com.au. If you are in Australia, you can complain to us first, and if you are not satisfied, to the Office of the Australian Information Commissioner (oaic.gov.au). If you are in the EU, UK or another region with similar laws, you have equivalent rights, including to object and to complain to your local regulator.
 
 ## 9. Minimum age
 
@@ -122,6 +122,6 @@ If we change this policy, we will update the date at the top and, for significan
 
 Edwin Liju, Australia
 
-Email: edwin@konohamedia.com.au
+Email: info@konohamedia.com.au
 
 This policy is also in the forme app: Profile > About > Privacy policy.
