@@ -9,7 +9,7 @@ forme is a food, training and body tracker for iPhone, made in Australia by Edwi
 
 ## Get help
 
-Email **[edwin@konohamedia.com.au](mailto:edwin@konohamedia.com.au?subject=forme%20support)** and we will reply as soon as we can, usually within two business days. It helps to include your iPhone model, the forme version (Profile > About) and what you were doing when the problem happened.
+Email **[info@konohamedia.com.au](mailto:info@konohamedia.com.au?subject=forme%20support)** and we will reply as soon as we can, usually within two business days. It helps to include your iPhone model, the forme version (Profile > About) and what you were doing when the problem happened.
 
 You can also reach support from inside the app: Profile > Contact support.
 
